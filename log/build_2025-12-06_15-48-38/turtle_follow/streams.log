@@ -1,0 +1,24 @@
+[1.159s] Invoking command in '/home/kielas/turtle_follow_ws/src/turtle_follow': PYTHONPATH=/home/kielas/turtle_follow_ws/build/turtle_follow/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_follow build --build-base /home/kielas/turtle_follow_ws/build/turtle_follow/build install --record /home/kielas/turtle_follow_ws/build/turtle_follow/install.log --single-version-externally-managed install_data
+[1.675s] running egg_info
+[1.676s] writing ../../build/turtle_follow/turtle_follow.egg-info/PKG-INFO
+[1.677s] writing dependency_links to ../../build/turtle_follow/turtle_follow.egg-info/dependency_links.txt
+[1.677s] writing entry points to ../../build/turtle_follow/turtle_follow.egg-info/entry_points.txt
+[1.678s] writing requirements to ../../build/turtle_follow/turtle_follow.egg-info/requires.txt
+[1.678s] writing top-level names to ../../build/turtle_follow/turtle_follow.egg-info/top_level.txt
+[1.682s] reading manifest file '../../build/turtle_follow/turtle_follow.egg-info/SOURCES.txt'
+[1.683s] writing manifest file '../../build/turtle_follow/turtle_follow.egg-info/SOURCES.txt'
+[1.684s] running build
+[1.684s] running build_py
+[1.684s] copying turtle_follow/follower_controller.py -> /home/kielas/turtle_follow_ws/build/turtle_follow/build/lib/turtle_follow
+[1.684s] running install
+[1.685s] running install_lib
+[1.687s] copying /home/kielas/turtle_follow_ws/build/turtle_follow/build/lib/turtle_follow/follower_controller.py -> /home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages/turtle_follow
+[1.688s] byte-compiling /home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages/turtle_follow/follower_controller.py to follower_controller.cpython-310.pyc
+[1.690s] running install_data
+[1.691s] running install_egg_info
+[1.698s] removing '/home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages/turtle_follow-0.0.0-py3.10.egg-info' (and everything under it)
+[1.699s] Copying ../../build/turtle_follow/turtle_follow.egg-info to /home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages/turtle_follow-0.0.0-py3.10.egg-info
+[1.700s] running install_scripts
+[1.743s] Installing follower_controller script to /home/kielas/turtle_follow_ws/install/turtle_follow/lib/turtle_follow
+[1.744s] writing list of installed files to '/home/kielas/turtle_follow_ws/build/turtle_follow/install.log'
+[1.813s] Invoked command in '/home/kielas/turtle_follow_ws/src/turtle_follow' returned '0': PYTHONPATH=/home/kielas/turtle_follow_ws/build/turtle_follow/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kielas/turtle_follow_ws/install/turtle_follow/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_follow build --build-base /home/kielas/turtle_follow_ws/build/turtle_follow/build install --record /home/kielas/turtle_follow_ws/build/turtle_follow/install.log --single-version-externally-managed install_data
